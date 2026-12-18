@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 
 const connectToDB = async()=>{
-    await mongoose.connect("mongodb+srv://nagarajumllv_db_user:AUG67wKEZNAWuepA@devtinder.qbix6vj.mongodb.net/devtinder")
+    await mongoose.connect("mongodb+srv://nagarajumllv_db_user:AgV5NyCFdNoFyd6D@devtinder.qbix6vj.mongodb.net/")
 }
 
 export default connectToDB;
